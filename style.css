@@ -1,0 +1,178 @@
+* {
+  margin: 0px;
+  font-family: sans-serif;
+}
+/*header styles*/
+header {
+  background-color: #7600bc;
+  color: white;
+  font-family: sans-serif;
+  padding: 50px 50px 0px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.personal-info img {
+  width: 30px;
+}
+.contact-info {
+  display: flex;
+  align-items: center;
+  font-family: sans-serif;
+  font-style: italic;
+}
+.nav-info {
+  font-size: 20px;
+  color: rgb(222, 222, 222);
+  padding-right: 40px;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+  font-size: 30px;
+  color: white;
+  font-weight: bolder;
+}
+/*header styles end*/
+
+/*about-me section styles */
+
+#about-me {
+  display: flex;
+}
+.gif_image {
+  width: 600px;
+}
+.intro {
+  display: flex;
+}
+.intro h3 {
+  color: #7600bc;
+  font-family: sans-serif;
+  font-size: 60px;
+}
+.intro img {
+  width: 50px;
+}
+.bio {
+  padding: 50px;
+}
+.bio-details {
+  margin-top: 30px;
+  font-size: 30px;
+  font-family: sans-serif;
+  text-align: justify; /* this is for aligns 
+    the paragraph starting and end in same order*/
+}
+/* about-me section styles ends*/
+
+/*skills section styles start*/
+#skills {
+  font-size: 35px;
+  color: #7600bc;
+  margin: 40px 30px 30px 60px;
+}
+.skill-box {
+  height: 350px;
+  width: 300px;
+  border: 2px solid gray;
+  display: flex;
+  flex: wrap;
+  border-radius: 20px;
+  font-size: 30px;
+  box-shadow: 2px 2px 10px 0px gray;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.skill-box img {
+  width: 100px;
+  gap: 10px;
+}
+.skill-box p {
+  font-size: 20px;
+  color: black;
+}
+.skills-container {
+  display: flex;
+  column-gap: 30px;
+  row-gap: 30px;
+  flex-wrap: wrap;
+}
+.skill-box h3 {
+  font-size: 30px;
+  color: black;
+}
+/*skill box ends*/
+
+/*projectbox styles starts*/
+#project {
+  font-size: 35px;
+  color: #7600bc;
+  margin: 40px 30px 30px 60px;
+}
+#project div {
+  margin: 40px 30px 30px 60px;
+  color: black;
+}
+.pro {
+  margin: 40px 30px 30px 60px;
+  font-size: 19px;
+}
+#project hr {
+  margin: 40px 200px 40px 190px;
+  color: black;
+}
+/*projects section styles ends*/
+
+/*recommmendations styles start*/
+#recommendation {
+  margin: 40px 30px 30px 60px;
+}
+#recommendation h1 {
+  color: #7600bc;
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+.recommend {
+  width: 200px;
+  height: 90px;
+  margin: 10px 10px 10px 10px;
+  border-radius: 20px;
+  padding: 20px;
+  border: 2px solid black;
+  text-align: justify;
+  justify-content: center;
+}
+.rec-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+#recommendation h3 {
+  color: #7600bc;
+  font-size: 25px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-style: bold;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+input,
+textarea {
+  width: 600px;
+  margin-bottom: 10px;
+}
+footer {
+  font-size: 22px;
+  text-align: center;
+  margin: 20px;
+}
+footer hr {
+  margin: 40px 200px 40px 190px;
+}
+
+/*media querirs */
